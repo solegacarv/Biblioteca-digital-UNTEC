@@ -1,0 +1,10 @@
+C:\Users\diego\biblioteca-digital\src\main\java\cl\untec\biblioteca\config\DatabaseConnection.java
+C:\Users\diego\biblioteca-digital\src\main\java\cl\untec\biblioteca\controller\LibroServlet.java
+C:\Users\diego\biblioteca-digital\src\main\java\cl\untec\biblioteca\controller\LoginServlet.java
+C:\Users\diego\biblioteca-digital\src\main\java\cl\untec\biblioteca\controller\LogoutServlet.java
+C:\Users\diego\biblioteca-digital\src\main\java\cl\untec\biblioteca\dao\LibroDAO.java
+C:\Users\diego\biblioteca-digital\src\main\java\cl\untec\biblioteca\dao\PrestamoDAO.java
+C:\Users\diego\biblioteca-digital\src\main\java\cl\untec\biblioteca\dao\UsuarioDAO.java
+C:\Users\diego\biblioteca-digital\src\main\java\cl\untec\biblioteca\model\Libro.java
+C:\Users\diego\biblioteca-digital\src\main\java\cl\untec\biblioteca\model\Prestamo.java
+C:\Users\diego\biblioteca-digital\src\main\java\cl\untec\biblioteca\model\Usuario.java
